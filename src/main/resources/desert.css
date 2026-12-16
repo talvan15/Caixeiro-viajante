@@ -1,0 +1,102 @@
+.desert-app {
+    -fx-font-family: "DejaVu Sans", "System";
+    -fx-font-size: 14px;
+    -fx-font-smoothing-type: gray;
+    -paper: #f7eddc;
+    -panel: #fff8eb;
+    -ink: #30221d;
+    -muted: #654d40;
+    -rule: #dfc7aa;
+    -rust: #9d412a;
+    -hover: #efdbc1;
+    -focus: #115e73;
+    -fx-base: -panel;
+    -fx-background: -paper;
+    -fx-background-color: -paper;
+    -fx-text-background-color: -ink;
+    -fx-accent: -rust;
+    -fx-focus-color: -focus;
+    -fx-faint-focus-color: rgba(21, 103, 126, .22);
+}
+.desert-app.night {
+    -paper: #242036;
+    -panel: #312a46;
+    -ink: #fff3dd;
+    -muted: #dac4bf;
+    -rule: #59496c;
+    -rust: #f0ae83;
+    -hover: #493a5c;
+    -focus: #83dff0;
+}
+.label, .check-box { -fx-text-fill: -ink; }
+.header {
+    -fx-background-color: #36231f;
+    -fx-padding: 15 21 14 21;
+    -fx-border-width: 0 0 3 0;
+    -fx-border-color: #cf754d;
+    -fx-spacing: 15;
+}
+.brand {
+    -fx-font-family: "DejaVu Serif", "Serif";
+    -fx-font-size: 2.03em;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffd992;
+}
+.header .subtitle, .header .check-box { -fx-text-fill: #fff0d8; -fx-font-size: .88em; }
+.header .button { -fx-background-color: #54392f; -fx-text-fill: #fff0d8; -fx-border-color: #7e5949; }
+.tab-pane > .tab-header-area { -fx-padding: 0 14 0 14; }
+.tab-pane .tab-header-background { -fx-background-color: -panel; }
+.tab-pane .tab {
+    -fx-background-color: transparent;
+    -fx-padding: 8 14 8 14;
+    -fx-background-radius: 0;
+}
+.tab-pane .tab:selected { -fx-border-color: -rust; -fx-border-width: 0 0 3 0; }
+.tab-pane .tab-label { -fx-text-fill: -ink; -fx-font-weight: bold; }
+.screen { -fx-padding: 14 18 16 18; -fx-background-color: -paper; }
+.page-title {
+    -fx-font-family: "DejaVu Serif", "Serif";
+    -fx-font-weight: bold;
+    -fx-font-size: 1.68em;
+}
+.section-title { -fx-font-weight: bold; -fx-font-size: 1.14em; }
+.card {
+    -fx-background-color: -panel;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-border-color: -rule;
+    -fx-padding: 12 13 12 13;
+}
+.button, .combo-box, .spinner, .text-field {
+    -fx-background-color: -panel;
+    -fx-border-color: -rule;
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-text-fill: -ink;
+}
+.button { -fx-padding: 6 10 6 10; -fx-font-weight: bold; -fx-cursor: hand; }
+.button:hover, .combo-box:hover { -fx-background-color: -hover; }
+.button:focused, .combo-box:focused, .spinner:focused, .text-field:focused { -fx-border-color: -focus; }
+.button.primary { -fx-background-color: #9d412a; -fx-border-color: #833322; -fx-text-fill: #fff9ec; }
+.button.primary:hover { -fx-background-color: #77311f; }
+.button.primary:focused { -fx-border-color: #60b7d4; -fx-border-width: 2; -fx-padding: 5 9 5 9; }
+.combo-box .list-cell { -fx-text-fill: -ink; }
+.combo-box-popup .list-view { -fx-background-color: -panel; }
+.list-cell:filled:selected, .list-cell:filled:hover { -fx-background-color: -hover; -fx-text-fill: -ink; }
+.check-box .box { -fx-background-color: -panel; -fx-border-color: -rule; -fx-border-radius: 4; }
+.check-box:focused .box { -fx-border-color: -focus; }
+.check-box:selected .mark { -fx-background-color: -rust; }
+.spinner .text-field { -fx-border-width: 0; }
+.spinner .increment-arrow-button, .spinner .decrement-arrow-button { -fx-background-color: -hover; }
+.slider .track { -fx-background-color: -rule; }
+.slider .thumb { -fx-background-color: -rust; }
+.progress-bar > .track { -fx-background-color: -hover; -fx-background-radius: 10; }
+.progress-bar > .bar { -fx-background-color: -rust; -fx-background-radius: 10; -fx-padding: 3; }
+.page-scroll, .page-scroll > .viewport { -fx-background-color: -paper; }
+.eyebrow, .field-label { -fx-font-weight: bold; -fx-font-size: .85em; -fx-text-fill: -rust; }
+.description, .muted { -fx-text-fill: -muted; }
+.muted { -fx-font-size: .86em; }
+.mono, .route { -fx-font-family: "DejaVu Sans Mono", "Monospaced"; -fx-font-size: .86em; }
+.comparison { -fx-font-weight: bold; -fx-text-fill: -focus; }
+.narrator { -fx-font-size: 1.06em; }
+.cost { -fx-font-weight: bold; -fx-font-size: 1.85em; }
